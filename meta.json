@@ -1,0 +1,23 @@
+{
+ "scope": "flows",
+ "flows": [
+  {"channel": "Meta", "ad": "Jetzt BILDplus für nur 19,99 € im Jahr sichern.", "headline": "1 Jahr BILDplus für 19,99 €", "paywall_opens_on": "the 19,99 € year (1,67 € a month), preselected, 79,99 € a year after", "note": "asks their topic and opens a BILDplus article on it before the price"},
+  {"channel": "Meta", "ad": "Ein Monat geht auf uns: Hol dir jetzt BILDplus und sichere dir 1 Monat geschenkt.", "headline": "1 Monat BILDplus geschenkt", "paywall_opens_on": "the year at 79,99 €, preselected next to 7,99 € a month (Save 15,89 €)", "note": "shows the free month as a timeline that ends by itself, then asks their club and for pushes with its goals"},
+  {"channel": "Google", "ad": "BILD am SONNTAG – Deutschlands größte Sonntagszeitung · Jetzt digital als ePaper lesen · 2 Monate testen und 50 % sparen", "headline": "Deutschlands größte Sonntagszeitung, in der BILD App", "paywall_opens_on": "BILDplus Premium, 12,99 € a month with the ePaper", "note": "asks which edition they read and shows it ready from 22:00 the evening before"}
+ ],
+ "ads_link_to": "Meta: the web (angebot.bild.de); Google: installs the BILD ePaper app, not the BILD app",
+ "prices": {"yearly": "79,99 € (BILDplus Digital); 19,99 € first year in the Meta ad", "monthly": "7,99 € (BILDplus Digital) · 12,99 € (BILDplus Premium, with ePaper)", "trial": "7 days after the first download, no auto-renewal", "source": "German App Store listing text; Meta Ad Library"},
+ "today": {"text": "every install opens on the same BILD home page, with 7 days of BILDplus free after the first download", "source": "audit_frames (App Store screenshots and listing; not our_pass)"},
+ "asks": ["What should BILDplus open on?", "Which club do you follow?", "When do you read the paper?"],
+ "paywall": {"headline": "1 Jahr BILDplus für 19,99 €", "uses_answers": true},
+ "rebuild": "each ad’s promise opens its own first launch: the 19,99 € year kept, the free month as a timeline, the Sunday paper with Premium first",
+ "ideas": [
+  {"n": 1, "title": "Keep the ad’s price in the app", "screen": "Paywall", "outcome": "CR +10–20%"},
+  {"n": 2, "title": "Ask for pushes with their club", "screen": "First win", "outcome": "CR +5–10%"},
+  {"n": 3, "title": "Show the free month as a timeline that ends by itself", "screen": "Arrive", "outcome": "CR +5–10%"},
+  {"n": 4, "title": "Make the year the obvious choice", "screen": "Paywall", "outcome": "ARPU +10–15%"},
+  {"n": 5, "title": "Offer Premium to readers who came for the paper", "screen": "Paywall", "outcome": "ARPU +5–10%"}
+ ],
+ "languages": ["en", "de"],
+ "url": "https://eddieatadapty.github.io/bild-flow-rebuild/"
+}
